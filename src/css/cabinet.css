@@ -1,0 +1,45 @@
+body {
+  background-color: black;
+}
+
+.porte {
+    
+  background-color: #443850;
+  color: #a9beda;
+  border-radius: 30px 30px 30px 30px;
+  border: 5px solid #4d4db0;
+  margin: 5vh 70vh 0px 40vh;
+  padding: 50px 0px 100px 0px;
+  text-align: center;
+  text-shadow: 3px 4px 2px black;
+  
+
+  h2 {
+    padding: 0px 100px 0px 100px;
+    margin-bottom: 50px;
+  }
+  p{text-align: center;}
+
+  a{background-color: #443850;
+  color: #a9beda;
+  border-radius: 30px 30px 30px 30px;
+  border: 2px solid #4d4db0;
+  margin: 20px 20px 20px 20px;
+  text-align: auto;
+   text-decoration: none;}
+
+
+   .zone-secrete {
+  position: absolute;
+  top: 60vh;
+  left: 70vw;
+  width: 3vw;
+  height: 3vw;
+cursor: pointer;}
+img {
+    border: 8px solid black;
+    margin: 3vh 0px 0px 5vh;
+    border-radius: 200px 200px 200px 200px;
+  }
+
+}

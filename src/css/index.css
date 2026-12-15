@@ -1,0 +1,28 @@
+body {
+  background-color: black;
+}
+
+.accueil {
+  background-color: #443850;
+  color: #a9beda;
+  border-radius: 30px 30px 30px 30px;
+  border: 5px solid #4d4db0;
+  margin: 5vh 70vh 0px 70vh;
+  padding-bottom: 300px;
+  text-align: center;
+  text-shadow: 3px 4px 2px black;
+
+  p {
+    padding: 0px 100px 0px 100px;
+    margin-bottom: 50px;
+  }
+
+  a {
+    border: 3px solid black;
+    text-align: center;
+    padding: 10px 100px 10px 100px;
+    background-color: #4d4db0;
+    color: #a9beda;
+    text-decoration: none;
+  }
+}
